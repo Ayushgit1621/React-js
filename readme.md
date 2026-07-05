@@ -35,6 +35,6 @@ This repository is primarily for learning and personal growth. Suggestions, impr
 If you'd like to connect or follow my development journey:
 
 GitHub: https://github.com/Ayushgit1621
-LinkedIn: https://www.linkedin.com/in/your-linkedin-profile/
+LinkedIn: https://www.linkedin.com/in/ayush-kumar-dubey-ba3621363
 
 ## Note: If you find this repository useful or inspiring, consider giving it a star!
