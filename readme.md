@@ -1,6 +1,6 @@
 # React.js Learning Journey
 
-Welcome to my React.js Learning Journey repository! 🚀
+Welcome to my React.js Learning Journey repository! 
 
 This repository documents my progress as I learn React.js from the fundamentals to building real-world applications. It serves as a personal knowledge base where I practice concepts, experiment with features, and develop projects to strengthen my frontend development skills.
 
