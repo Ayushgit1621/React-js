@@ -1,7 +1,7 @@
 import React from 'react'
-
+// Made as to seggregate everything related to card in this file itself (Html+Css+JS) so we can use this as many times as we want 
 function Card(props) {
-    console.log("props", props);
+    console.log("props", props); //gives us object (empty by default)
   return (
     <div className="mt-8 w-80 rounded-xl overflow-hidden bg-black shadow-lg">
       <img
@@ -9,7 +9,6 @@ function Card(props) {
   alt="Profile"
   className="w-full h-64 object-cover rounded-t-xl"
 />
-
       <div className="p-5">
         <h2 className="text-white text-2xl font-bold">
           Bored Ape
@@ -26,5 +25,4 @@ function Card(props) {
     </div>
   )
 }
-
 export default Card
