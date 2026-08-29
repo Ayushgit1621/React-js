@@ -1,5 +1,7 @@
 import { useState } from 'react'
-
+import header from './components/header/header'
+import footer from './components/footer/footer'
+import home from './components/home/home'
 import './App.css'
 
 function App() {
@@ -7,7 +9,7 @@ function App() {
 
   return (
     <>
-    <h1 className='bg-green-600 text-center text-black p-4'>React Router</h1>
+   
     </>
   )
 }
