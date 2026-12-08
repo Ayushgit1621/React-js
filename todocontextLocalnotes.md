@@ -4,7 +4,6 @@
 
 ```javascript
 function TodoForm() {
-    
 
     return (
         <form  className="flex">
@@ -18,6 +17,7 @@ function TodoForm() {
             </button>
         </form>
     );
+
 }
 
 export default TodoForm;

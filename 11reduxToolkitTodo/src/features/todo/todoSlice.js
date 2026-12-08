@@ -29,7 +29,7 @@ import { createSlice, nanoid } from "@reduxjs/toolkit";
 
  // Function always has a state and an action. state gives the access to the values stored in it presently and action is the thing we do to the values
 
- // in the text we use action.payload to get the text we get as in the todo to be stored
+ // in the text we use action.payload to get the text we get as in the todo to be stored this tells what have been done 
 
  export const {addTodo,removeTodo}= todoSlice.actions
 
