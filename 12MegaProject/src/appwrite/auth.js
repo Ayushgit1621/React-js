@@ -1,4 +1,4 @@
-import conf from '../conf.js';
+import conf from '../conf/conf.js';
 import {Client, Account, ID} from "appwrite";
 
 // An auth service class Handles all Appwrite user authentication in one place
