@@ -28,7 +28,7 @@ function App() {
   },[])
 
   return !loading ?(
-    <div className=' text-2xl text-black min-h-screen flex flex-col justify-between bg-gray-400'>TEST
+    <div className=' text-2xl text-black min-h-screen flex flex-col justify-between bg-gray-400'>
       <Header/>
       <main className='my-auto'>
         TODO: {/* <Outlet/> */}

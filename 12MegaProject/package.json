@@ -12,6 +12,7 @@
   "dependencies": {
     "@reduxjs/toolkit": "^2.16.0",
     "@tailwindcss/vite": "^4.3.5",
+    "@tinymce/tinymce-react": "^6.3.1",
     "appwrite": "^30.0.0",
     "html-react-parser": "^6.1.11",
     "react": "^19.3.1",

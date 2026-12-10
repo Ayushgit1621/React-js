@@ -9,6 +9,10 @@ import PostCard from "./PostCard"
 import Input from "./Input"
 import RTE from "./RTE";
 import AuthLayout from "./AuthLayout"
+import PostForm from "./PostForm/PostForm";
+import Select from "./Select"
+import Signup from "./Signup"
+
 
 export {
     Header,
@@ -16,5 +20,5 @@ export {
     Container,
     Logo,
     Logoutbtn, Input, PostCard, Button, Login,RTE,
-    AuthLayout,
+    AuthLayout,PostForm,Select,Signup,
 }

@@ -1,5 +1,5 @@
 import React from 'react'
-import appwriteService from "../appqwrite/configu"
+import appwriteService from "../appwrite/configu"
 import { Link } from 'react-router-dom'
 
 
