@@ -1,5 +1,5 @@
 // Real time editor 
-import React from 'react'
+
 import {Editor} from '@tinymce/tinymce-react'
 import { Controller } from 'react-hook-form'
 
@@ -47,6 +47,7 @@ export default function RTE({name, control, label,defaultValue=""}) {
             content_style: "body { font-family:Helvetica,Arial,sans-serif; font-size:14px }"
             }
         }
+
         onEditorChange={onChange}// If anychange in the editor, then it is governed by the onChange
     />
         )}
