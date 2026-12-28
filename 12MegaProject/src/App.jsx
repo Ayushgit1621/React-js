@@ -31,7 +31,7 @@ function App() {
     <div className=' text-2xl text-black min-h-screen flex flex-col justify-between bg-gray-400'>
       <Header/>
       <main className='my-auto'>
-        TODO: {/* <Outlet/> */}
+        TODO: <Outlet/>
       </main>
       <Footer/>  
     </div>

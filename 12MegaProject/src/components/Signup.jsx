@@ -10,9 +10,10 @@ function Signup() {
     const navigate= useNavigate()
     const dispatch= useDispatch()
     const [error, setError]= useState()
-    const {register, handleSubmit}= useForm()
+    const {register, handleSubmit,formState: { errors },}= useForm()
 
     const signup= async(data)=>{
+        console.log("2. SIGNUP FUNCTION RAN:", data);
         setError('')
         try{
             const session=await authService.createAccount(data)
@@ -41,7 +42,7 @@ function Signup() {
         <Link to="/login" className='font-medium text-primary transition-all duration-200 hover:underline'>Sign In</Link>
         </p>
         {error && <p className='text-red-600 mt-8 text-center'>{error}</p> }
-        <form onSubmit={handleSubmit(signup)}>
+        <form onSubmit={handleSubmit(signup,(formErrors)=>console.log("Validation failed", formErrors))}>
             <div className='space-y-5'>
                 <Input
                 label="Full name:"
@@ -49,8 +50,10 @@ function Signup() {
                 {...register("name",{
                     required:true,
                     validate:{
-                        matchPattern:(value)=>/([A-Z])\w+/g.test(value)|| "Enter a valid name"}
+                        matchPattern:(value)=>/^[A-Za-z\s]+$/.test(value)|| "Enter a valid name"}
                     })}/>
+                    {errors.name && <p className='text-red-600 text-sm'>{errors.name.message}</p>}
+
                     <Input
                     label="Email:"
                     placeholder="Enter your email"
@@ -63,6 +66,8 @@ function Signup() {
                         }
                     })}
                     />
+                    {errors.email && <p className='text-red-600 text-sm'>{errors.email.message}</p>}
+
                     <Input label="Password:" placeholder="Enter your password" 
                     type="password" 
                     {...register("password", { required: true,
@@ -71,7 +76,9 @@ function Signup() {
                     "Password must be at least 8 characters with uppercase, lowercase, number, and special character",
                 }
                 })}/>
-                <Button type='submit' className='w-full'>Create Account</Button>
+                {errors.password && <p className='text-red-600 text-sm'>{errors.password.message}</p>}
+
+                <Button type='submit' className='w-full' onClick={() => console.log("0. BUTTON CLICKED")}>Create Account</Button>
 
             </div>
         </form>

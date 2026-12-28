@@ -15,6 +15,7 @@ function Login() {
     const [error,setError]= useState("")
 
     const login =async(data)=>{
+        console.log("2. LOGIN FUNCTION RAN:", data);
         setError("")// empty out the errors on every login submission
         try{
             const session= await authService.login(data)
@@ -46,7 +47,7 @@ function Login() {
                         </Link>
                     </p>
                     {error && <p className='text-red-600 mt-8 text-center'>{error}</p>}
-                    <form onSubmit={handleSubmit(login)} className='mt-8'>
+                    <form onSubmit={handleSubmit(login, (formErrors)=>console.log("Validation failed", formErrors))} className='mt-8'>
                         {/** handleSubmit does manages the state of the input data on the submission of the form, accepts all the values entered in the inpu field */}
                         <div className='space-y-5'>
                             <Input label="Email:"
@@ -60,16 +61,16 @@ function Login() {
                                 }
                             })}
                            />
-                           // we input js and thru useForm so we use ... spread since we retain the old values or else everytime the new value overwrites the older ones
+                           {/* // we input js and thru useForm so we use ... spread since we retain the old values or else everytime the new value overwrites the older ones
 
                             // Register takes key value pairs, second one is objects 
-                            // For the regular expressions we use: regexp
+                            // For the regular expressions we use: regexp */}
                             <Input label="Password:"
                             placeholder="Enter your password"
                             type="password"
                             {...register("password", {required:true})}
                            />
-                           <Button className="w-full">Sign in</Button>
+                           <Button type="submit"className="w-full" onClick={() => console.log("0. BUTTON CLICKED")}>Sign in</Button>
 
                         </div>
                         </form> 

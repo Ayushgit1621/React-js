@@ -12,7 +12,7 @@ function Button({
      // If user passes some extra properties then also it gets applied
 }) {
   return (
-    <button className={`px-4 py-2 rounded-lg ${className} ${textColor} ${bgColor}`}{...props}>
+    <button type = {type} className={`px-4 py-2 rounded-lg ${className} ${textColor} ${bgColor}`}{...props}>
         {children}
     </button>
   )

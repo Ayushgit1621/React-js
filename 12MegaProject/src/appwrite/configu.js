@@ -11,12 +11,12 @@ export class DBService{
                 .setEndpoint(conf.appwriteUrl)
                 .setProject(conf.appwriteProjectId);
 
-        this.databases=  new Databases();
-        this.storage= new Storage();
+        this.databases=  new Databases(this.client);
+        this.storage= new Storage(this.client);
     }
     async createPost({title, slug, content, featuredimg, status, userID}){
         try{
-            await this.databases.createDocument(conf.appwriteDBId, conf.appwritecollecnId, slug,{
+            return await this.databases.createDocument(conf.appwriteDBId, conf.appwritecollecnId, slug,{
                 title,
                 content,
                 featuredimg,
@@ -31,7 +31,7 @@ export class DBService{
     }
     async updatePost(slug,{title, content, featuredimg, status}){
         try{
-            await this.databases.updateDocument(conf.appwriteDBId, conf.appwritecollecnId, slug,{
+            return await this.databases.updateDocument(conf.appwriteDBId, conf.appwritecollecnId, slug,{
                 title,
                 content,
                 featuredimg,
@@ -69,11 +69,11 @@ export class DBService{
             )
         }
         catch(error){
-            console.log("Appwwrite service :: getPosts :: error", error);
+            console.log("Appwrite service :: getPosts :: error", error);
             return false;
         }
     }
     }
 
-const dbService =new DBService
+const dbService =new DBService()
 export default dbService;

@@ -34,7 +34,7 @@ export class AuthService{
     // 2. Logs an existing user in using email and password
     async login({email,password}){
         try{
-            await this.account.createEmailSession(email,password)
+           return await this.account.createEmailPasswordSession(email,password)
         }
         catch(error){
             throw error;
@@ -44,7 +44,7 @@ export class AuthService{
     // 3. Checks if a user is currently logged in
     async getCurrentUser(){
         try{
-            await this.account.get();
+            return await this.account.get();
         }
         catch(error){
             console.log("Appwrite service :: getCurrentUser :: error", error); 
